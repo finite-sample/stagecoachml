@@ -5,7 +5,7 @@ build-backend = "uv_build"
 [project]
 name = "stagecoachml"
 version = "0.3.0"
-description = "Reusable upstream representations and independent online prediction for scikit-learn"
+description = "Split a scikit-learn model into a reusable upstream encoder and a fast online estimator for prediction"
 readme = "README.md"
 requires-python = ">=3.13"
 license = "MIT"
