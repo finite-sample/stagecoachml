@@ -1,4 +1,6 @@
+<!-- py-canon:title:start -->
 # stagecoachml: reusable representations for online prediction
+<!-- py-canon:title:end -->
 
 [![PyPI - Version](https://img.shields.io/pypi/v/stagecoachml.svg)](https://pypi.org/project/stagecoachml)
 [![Downloads](https://static.pepy.tech/badge/stagecoachml)](https://pepy.tech/projects/stagecoachml)
