@@ -35,7 +35,7 @@ class PredictionEncoder(TransformerMixin, BaseEstimator):
 
     def fit(
         self, X: Any, y: Any, sample_weight: np.ndarray | None = None
-    ) -> "PredictionEncoder":
+    ) -> PredictionEncoder:
         """Fit the predictor on upstream data.
 
         Args:

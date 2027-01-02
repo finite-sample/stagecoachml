@@ -1,13 +1,16 @@
 """Classification with reusable upstream representations."""
 
-from typing import Any
+from typing import TYPE_CHECKING, Any
 
-import numpy as np
 from sklearn.base import ClassifierMixin
 from sklearn.utils.validation import check_is_fitted
 
 from ._base import StagecoachBase
-from .state import EncodedState
+
+if TYPE_CHECKING:
+    import numpy as np
+
+    from .state import EncodedState
 
 
 class StagecoachClassifier(ClassifierMixin, StagecoachBase):
@@ -40,7 +43,7 @@ class StagecoachClassifier(ClassifierMixin, StagecoachBase):
         sample_weight: np.ndarray | None = None,
         *,
         groups: Any = None,
-    ) -> "StagecoachClassifier":
+    ) -> StagecoachClassifier:
         """Fit the encoder and online classifier.
 
         Args:

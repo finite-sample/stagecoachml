@@ -94,7 +94,7 @@ class StagecoachBase(BaseEstimator):
             ]
         return X[:, self.upstream_positions_], X[:, self.online_positions_]
 
-    def _fit(self, X: Any, y: Any, sample_weight: Any, groups: Any) -> "StagecoachBase":
+    def _fit(self, X: Any, y: Any, sample_weight: Any, groups: Any) -> StagecoachBase:
         # Invalidate a previous fit before any validation or component training.
         for name in list(vars(self)):
             if name.endswith("_"):
