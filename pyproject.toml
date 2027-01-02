@@ -7,7 +7,7 @@ name = "stagecoachml"
 version = "0.3.0"
 description = "Split a scikit-learn model into a reusable upstream encoder and a fast online estimator for prediction"
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.14"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [
@@ -34,14 +34,14 @@ classifiers = [
     "Intended Audience :: Science/Research",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Topic :: Scientific/Engineering :: Artificial Intelligence",
     "Topic :: Software Development :: Libraries :: Python Modules",
     "Typing :: Typed"
 ]
 dependencies = [
-    "numpy>=2.1.0",
+    "numpy>=2.3.3",
     "pandas>=3.1.0",
     "scikit-learn>=1.10.0"
 ]
@@ -59,7 +59,7 @@ module-root = ""
 
 [tool.ruff]
 line-length = 88
-target-version = "py313"
+target-version = "py314"
 src = ["stagecoachml", "tests"]
 extend-include = ["*.ipynb"]
 extend-exclude = ["examples/**"]

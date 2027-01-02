@@ -1,11 +1,13 @@
 """Regression with reusable upstream representations."""
 
-from typing import Any
+from typing import TYPE_CHECKING, Any
 
-import numpy as np
 from sklearn.base import RegressorMixin
 
 from ._base import StagecoachBase
+
+if TYPE_CHECKING:
+    import numpy as np
 
 
 class StagecoachRegressor(RegressorMixin, StagecoachBase):
@@ -54,7 +56,7 @@ class StagecoachRegressor(RegressorMixin, StagecoachBase):
         sample_weight: np.ndarray | None = None,
         *,
         groups: Any = None,
-    ) -> "StagecoachRegressor":
+    ) -> StagecoachRegressor:
         """Fit the encoder and online regressor.
 
         Args:
