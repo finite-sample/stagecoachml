@@ -1,13 +1,11 @@
 """Regression with reusable upstream representations."""
 
-from typing import TYPE_CHECKING, Any
+from typing import Any
 
+import numpy as np  # noqa: TC002
 from sklearn.base import RegressorMixin
 
 from ._base import StagecoachBase
-
-if TYPE_CHECKING:
-    import numpy as np
 
 
 class StagecoachRegressor(RegressorMixin, StagecoachBase):

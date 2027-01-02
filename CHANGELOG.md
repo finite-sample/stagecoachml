@@ -13,6 +13,11 @@ versions shipped.
 
 ## Unreleased
 
+## 0.4.0 - 2027-01-02
+
+- Require Python 3.14 or later. Python 3.13 users can stay on 0.3.0.
+- Set the minimum dependency versions to NumPy 2.3.3, pandas 3.0.2 and scikit-learn 1.8.0.
+
 ### Performance
 
 - Prepared states reuse their validated entity index for repeated candidate lookups, including after serialization.

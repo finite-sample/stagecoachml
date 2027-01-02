@@ -1,16 +1,13 @@
 """Classification with reusable upstream representations."""
 
-from typing import TYPE_CHECKING, Any
+from typing import Any
 
+import numpy as np  # noqa: TC002
 from sklearn.base import ClassifierMixin
 from sklearn.utils.validation import check_is_fitted
 
 from ._base import StagecoachBase
-
-if TYPE_CHECKING:
-    import numpy as np
-
-    from .state import EncodedState
+from .state import EncodedState  # noqa: TC001
 
 
 class StagecoachClassifier(ClassifierMixin, StagecoachBase):

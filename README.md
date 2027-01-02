@@ -35,7 +35,7 @@ representation quality, freshness, and lookup overhead.
 pip install stagecoachml
 ```
 
-Requires Python 3.14+ and scikit-learn 1.6+. To work from a checkout, use
+Requires Python 3.14+ and scikit-learn 1.8+. To work from a checkout, use
 `pip install -e .`.
 
 ## Prepare once, score many candidates
